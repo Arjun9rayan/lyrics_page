@@ -1,0 +1,99 @@
+/* .container {
+    display: flex;
+} */
+body {
+    background-color: beige;
+}
+
+
+.phase1 {
+    display: flex;
+}
+
+#line15 {
+    border: 1px solid black;
+}
+
+
+.left_line14 {
+    height: 400px;
+    width: 400px;
+    float: left;
+    text-align: left;
+
+    margin-left: 170px;
+
+
+    /* background-color: pink; */
+}
+
+.right_line18 {
+    height: 400px;
+    width: 500px;
+    float: left;
+    margin-left: 50px;
+}
+
+
+
+
+.phase2 {
+    display: flex;
+    justify-content: center;
+}
+
+
+.div1 {
+    height: 450px;
+    width: 300px;
+    margin-top: 20px;
+    border-right: 2px solid black;
+    text-align: center;
+
+
+}
+
+.div2 {
+    height: 450px;
+    width: 300px;
+    margin-top: 20px;
+    border-right: 2px solid black;
+    text-align: center;
+}
+
+.div3 {
+    height: 450px;
+    width: 300px;
+    margin-top: 20px;
+    border-right: 2px solid black;
+    text-align: center;
+}
+
+.div4 {
+    height: 450px;
+    width: 300px;
+    margin-top: 20px;
+    text-align: center;
+
+}
+
+
+.phase3 {
+    display: flex
+}
+
+.line81 {
+    height: 500px;
+    width: 1200px;
+
+    margin-top: 20px;
+    margin-left: 150px;
+    text-align: left;
+}
+
+.lyrics {
+    height: 500px;
+    width: 1200px;
+
+    text-align: left;
+}
